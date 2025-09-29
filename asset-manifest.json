@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/karthikeyan-portfolio/static/css/main.e6c13ad2.css",
+    "main.js": "/karthikeyan-portfolio/static/js/main.904d0e93.js",
+    "static/js/453.cb58fbc1.chunk.js": "/karthikeyan-portfolio/static/js/453.cb58fbc1.chunk.js",
+    "index.html": "/karthikeyan-portfolio/index.html",
+    "main.e6c13ad2.css.map": "/karthikeyan-portfolio/static/css/main.e6c13ad2.css.map",
+    "main.904d0e93.js.map": "/karthikeyan-portfolio/static/js/main.904d0e93.js.map",
+    "453.cb58fbc1.chunk.js.map": "/karthikeyan-portfolio/static/js/453.cb58fbc1.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.904d0e93.js"
+  ]
+}
